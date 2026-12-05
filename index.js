@@ -39,11 +39,13 @@ const clientOrigins = [
   'http://localhost:3000',
   ...(process.env.CLIENT_URL || '')
     .split(',')
-    .map((origin) => origin.trim())
+    .map(origin => origin.trim())
     .filter(Boolean),
 ];
 
-// Add Google sign-in only when both Google keys are configured.
+const isProduction =
+  process.env.NODE_ENV === 'production' || Boolean(process.env.RENDER);
+
 const socialProviders = {};
 if (process.env.GOOGLE_CLIENT_ID && process.env.GOOGLE_CLIENT_SECRET) {
   socialProviders.google = {
@@ -52,8 +54,8 @@ if (process.env.GOOGLE_CLIENT_ID && process.env.GOOGLE_CLIENT_SECRET) {
   };
 }
 
-// Check the assignment's uppercase and lowercase password rules on the server.
-const checkSignupPassword = createAuthMiddleware(async (context) => {
+
+const checkSignupPassword = createAuthMiddleware(async context => {
   if (context.path !== '/sign-up/email') return;
 
   const password = context.body?.password;
@@ -72,6 +74,15 @@ const auth = betterAuth({
   baseURL: process.env.BETTER_AUTH_URL,
   secret: process.env.BETTER_AUTH_SECRET,
   trustedOrigins: clientOrigins,
+  advanced: isProduction
+    ? {
+        defaultCookieAttributes: {
+          sameSite: 'none',
+          secure: true,
+          httpOnly: true,
+        },
+      }
+    : undefined,
   emailAndPassword: { enabled: true, minPasswordLength: 6 },
   socialProviders,
   hooks: { before: checkSignupPassword },
@@ -94,7 +105,8 @@ const auth = betterAuth({
 app.use(
   cors({
     origin(origin, callback) {
-      if (!origin || clientOrigins.includes(origin)) return callback(null, true);
+      if (!origin || clientOrigins.includes(origin))
+        return callback(null, true);
       return callback(new Error('Origin is not allowed by CORS'));
     },
     credentials: true,

@@ -1,0 +1,352 @@
+[
+  {
+    "name": "Komact X20 Compact Hydraulic Excavator",
+    "category": "Construction",
+    "description": "Zero-tail-swing 2.0-tonne mini excavator engineered for urban trenching, utility tie-ins, and tight-access commercial site prep. Equipped with quick-coupler hydraulics and enclosed climate cab.",
+    "brand": "Komact",
+    "model": "X20-NTB",
+    "condition": "Like New",
+    "rentalType": "Daily",
+    "rentalPrice": 340,
+    "totalQuantity": 4,
+    "availableQuantity": 3,
+    "location": "Austin, TX",
+    "image": "/src/assets/images/equip_construction_excavator_1794926296927.jpg",
+    "terms": "Operator certification or verified site insurance required. Returned with full diesel tank; delivery available within 50 miles.",
+    "specs": [
+      "Operating Weight: 2,040 kg",
+      "Max Dig Depth: 2.58 m",
+      "Engine Output: 18.5 kW Tier 4",
+      "Auxiliary Flow: 38 L/min"
+    ],
+    "status": "Approved",
+    "owner": {
+      "userId": "6b059f13a46de1fef34c4c6e",
+      "name": "Test Owner",
+      "email": "testowner1@gmail.com"
+    },
+    "rating": 4.9,
+    "reviewCount": 14,
+    "createdAt": {
+      "$date": "2026-10-10T09:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-10T09:00:00.000Z"
+    }
+  },
+  {
+    "name": "Atlas 40mm Anamorphic Cinema Production Rig",
+    "category": "Photography",
+    "description": "Turnkey 6K full-frame cinema camera package featuring a calibrated 40mm anamorphic prime, carbon-fiber swing-away matte box, wireless follow focus, and OConnor fluid head tripod.",
+    "brand": "Blackmagic / Atlas",
+    "model": "URSA-A40 Kit",
+    "condition": "Like New",
+    "rentalType": "Daily",
+    "rentalPrice": 285,
+    "totalQuantity": 3,
+    "availableQuantity": 2,
+    "location": "Los Angeles, CA",
+    "image": "/src/assets/images/equip_photography_cinema_rig_1794926296393.jpg",
+    "terms": "COI equipment coverage or Stripe deposit hold required. Includes 2x 1TB CFast media and 4x V-Mount 150Wh batteries.",
+    "specs": [
+      "Sensor: 6K Full-Frame 15-Stop DR",
+      "Mount: PL / EF Interchangeable",
+      "Lens: Atlas Orion 40mm T2",
+      "Support: OConnor 1030D Carbon"
+    ],
+    "status": "Approved",
+    "owner": {
+      "userId": "6b059f13a46de1fef34c4c6e",
+      "name": "Test Owner",
+      "email": "testowner1@gmail.com"
+    },
+    "rating": 5.0,
+    "reviewCount": 19,
+    "createdAt": {
+      "$date": "2026-10-18T11:30:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-18T11:30:00.000Z"
+    }
+  },
+  {
+    "name": "Sprinter 2500 High-Roof Cargo Fleet Van",
+    "category": "Transport",
+    "description": "Commercial 170-inch wheelbase high-roof cargo van outfitted with E-track load restraints, 3,800 lb payload capacity, rear step bumper, and integrated telematics.",
+    "brand": "Mercedes-Benz",
+    "model": "Sprinter 2500 HR",
+    "condition": "Excellent",
+    "rentalType": "Weekly",
+    "rentalPrice": 890,
+    "totalQuantity": 5,
+    "availableQuantity": 4,
+    "location": "Dallas, TX",
+    "image": "/src/assets/images/equip_vehicle_cargo_van_1794926296946.jpg",
+    "terms": "Valid commercial or standard driver license (25+). 1,000 miles/week included; $0.35/mile thereafter.",
+    "specs": [
+      "Cargo Volume: 469 cu ft",
+      "Payload Capacity: 3,812 lbs",
+      "Interior Standing Height: 79.1 in",
+      "Drivetrain: 2.0L Turbo Diesel AWD"
+    ],
+    "status": "Approved",
+    "owner": {
+      "userId": "6b059f13a46de1fef34c4c6e",
+      "name": "Test Owner",
+      "email": "testowner1@gmail.com"
+    },
+    "rating": 4.8,
+    "reviewCount": 11,
+    "createdAt": {
+      "$date": "2026-10-22T08:15:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-22T08:15:00.000Z"
+    }
+  },
+  {
+    "name": "Kubota L3560 Utility Tractor & Front Loader",
+    "category": "Agriculture",
+    "description": "37-horsepower 4WD hydrostatic utility tractor paired with LA55 quick-attach front loader bucket. Ideal for grading, orchard maintenance, and acreage earthmoving.",
+    "brand": "Kubota",
+    "model": "L3560-LA55",
+    "condition": "Excellent",
+    "rentalType": "Weekly",
+    "rentalPrice": 1150,
+    "totalQuantity": 2,
+    "availableQuantity": 2,
+    "location": "Sacramento, CA",
+    "image": "/src/assets/images/equip_agriculture_tractor_1794926297846.jpg",
+    "terms": "Includes 66-inch material bucket. Flatbed delivery scheduled within 24h of booking confirmation.",
+    "specs": [
+      "Gross Horsepower: 37 HP",
+      "Transmission: HST Plus 3-Range",
+      "Lift Capacity: 1,715 lbs",
+      "PTO Power: 28 HP Rear 540 RPM"
+    ],
+    "status": "Approved",
+    "owner": {
+      "userId": "6b059f13a46de1fef34c4c6e",
+      "name": "Test Owner",
+      "email": "testowner1@gmail.com"
+    },
+    "rating": 4.9,
+    "reviewCount": 8,
+    "createdAt": {
+      "$date": "2026-10-28T13:45:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T13:45:00.000Z"
+    }
+  },
+  {
+    "name": "VoltMax Ranger 2000 LiFePO4 Field Power Station",
+    "category": "Electronics",
+    "description": "Silent zero-emission 2,048Wh industrial lithium power hub delivering 2,400W pure sine-wave AC output for remote telemetry rigs, camera carts, and cordless tool charging.",
+    "brand": "VoltMax",
+    "model": "Ranger 2000 Pro",
+    "condition": "New",
+    "rentalType": "Daily",
+    "rentalPrice": 85,
+    "totalQuantity": 10,
+    "availableQuantity": 8,
+    "location": "San Francisco, CA",
+    "image": "/src/assets/images/equip_electronics_power_station_1794926298673.jpg",
+    "terms": "Weather-resistant Pelican transit case and rapid 1.5h AC charge cable included.",
+    "specs": [
+      "Capacity: 2,048 Wh LiFePO4",
+      "Continuous Output: 2,400W (4,800W Surge)",
+      "AC Outlets: 4x 120V 20A Pure Sine",
+      "DC / USB-C: Dual 100W PD"
+    ],
+    "status": "Approved",
+    "owner": {
+      "userId": "6b059f13a46de1fef34c4c6e",
+      "name": "Test Owner",
+      "email": "testowner1@gmail.com"
+    },
+    "rating": 4.9,
+    "reviewCount": 22,
+    "createdAt": {
+      "$date": "2026-11-02T10:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-02T10:00:00.000Z"
+    }
+  },
+  {
+    "name": "Line-Array PA Stack & Truss Stage Wash System",
+    "category": "Event",
+    "description": "Complete dual-stack concert line-array PA system (8,000W RMS) paired with 12ft anodized aluminum box truss and warm tungsten LED stage wash fixtures for 500-guest venues.",
+    "brand": "QSC / Global Truss",
+    "model": "LA-8000 Stage Pack",
+    "condition": "Like New",
+    "rentalType": "Daily",
+    "rentalPrice": 520,
+    "totalQuantity": 3,
+    "availableQuantity": 3,
+    "location": "Chicago, IL",
+    "image": "/src/assets/images/equip_event_audio_rig_1794926298638.jpg",
+    "terms": "Includes all SpeakON cabling, DMX controller, and weighted baseplates. Setup tech available as optional note.",
+    "specs": [
+      "Audio Output: 8,000W Class-D Bi-Amp",
+      "Subwoofers: Dual 18-inch Cardioid",
+      "Truss Span: 12 ft x 10 ft F34 Box",
+      "Lighting: 8x Warm COB Stage Par"
+    ],
+    "status": "Approved",
+    "owner": {
+      "userId": "6b059f13a46de1fef34c4c6e",
+      "name": "Test Owner",
+      "email": "testowner1@gmail.com"
+    },
+    "rating": 4.8,
+    "reviewCount": 16,
+    "createdAt": {
+      "$date": "2026-11-05T15:20:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-05T15:20:00.000Z"
+    }
+  },
+  {
+    "name": "Komact S45 Site Trenching & Grading Fleet",
+    "category": "Construction",
+    "description": "Long-term monthly lease unit for civil contractors needing uninterrupted hydraulic earthmoving reliability across multi-phase commercial foundations.",
+    "brand": "Komact",
+    "model": "X20-Fleet Monthly",
+    "condition": "Excellent",
+    "rentalType": "Monthly",
+    "rentalPrice": 4200,
+    "totalQuantity": 2,
+    "availableQuantity": 2,
+    "location": "Houston, TX",
+    "image": "/src/assets/images/equip_construction_excavator_1794926296927.jpg",
+    "terms": "250-hour preventive maintenance check performed on-site at no extra charge.",
+    "specs": [
+      "Lease Term: 30 Calendar Days",
+      "Bucket Width: 18 in + 36 in Grading",
+      "Telematics: Live GPS Included",
+      "Service: On-Site PM Included"
+    ],
+    "status": "Approved",
+    "owner": {
+      "userId": "6b059f13a46de1fef34c4c6e",
+      "name": "Test Owner",
+      "email": "testowner1@gmail.com"
+    },
+    "rating": 4.7,
+    "reviewCount": 6,
+    "createdAt": {
+      "$date": "2026-11-07T09:10:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-07T09:10:00.000Z"
+    }
+  },
+  {
+    "name": "Indie Documentary Cinema & Power Bundle",
+    "category": "Photography",
+    "description": "Weekly production bundle pairing our 6K anamorphic cinema body with studio matte box and dual V-mount rapid charging kit.",
+    "brand": "Blackmagic / OConnor",
+    "model": "Docu-Pro W7",
+    "condition": "Excellent",
+    "rentalType": "Weekly",
+    "rentalPrice": 1350,
+    "totalQuantity": 2,
+    "availableQuantity": 2,
+    "location": "New York, NY",
+    "image": "/src/assets/images/equip_photography_cinema_rig_1794926296393.jpg",
+    "terms": "Pickup in Brooklyn Navy Yard or courier dispatch across NYC metro.",
+    "specs": [
+      "Recording: Blackmagic RAW 12:1",
+      "Monitor: 7-inch 2200-nit HDR SDI",
+      "Audio: Dual Mini-XLR Phantom",
+      "Weight: 6.4 kg Rigged"
+    ],
+    "status": "Approved",
+    "owner": {
+      "userId": "6b059f13a46de1fef34c4c6e",
+      "name": "Test Owner",
+      "email": "testowner1@gmail.com"
+    },
+    "rating": 4.9,
+    "reviewCount": 9,
+    "createdAt": {
+      "$date": "2026-11-09T16:40:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-09T16:40:00.000Z"
+    }
+  },
+  {
+    "name": "Mobile Solar-Ready Inverter Rack (4-Unit Pack)",
+    "category": "Electronics",
+    "description": "Monthly fleet allocation of portable high-output lithium power stations engineered for outdoor construction trailers and disaster response hubs.",
+    "brand": "VoltMax",
+    "model": "Ranger Fleet-M",
+    "condition": "New",
+    "rentalType": "Monthly",
+    "rentalPrice": 1180,
+    "totalQuantity": 3,
+    "availableQuantity": 3,
+    "location": "Denver, CO",
+    "image": "/src/assets/images/equip_electronics_power_station_1794926298673.jpg",
+    "terms": "Includes 400W foldable solar input cables and rack-mount transit cases.",
+    "specs": [
+      "Combined Storage: 8,192 Wh",
+      "MPPT Solar Input: 800W Max per unit",
+      "Cycle Rating: 3,500+ to 80%",
+      "Operating Temp: -10°C to 45°C"
+    ],
+    "status": "Pending",
+    "owner": {
+      "userId": "6b059f13a46de1fef34c4c6e",
+      "name": "Test Owner",
+      "email": "testowner1@gmail.com"
+    },
+    "rating": 4.8,
+    "reviewCount": 0,
+    "createdAt": {
+      "$date": "2026-11-14T11:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T11:00:00.000Z"
+    }
+  },
+  {
+    "name": "Sprinter 2500 Mobile Production Grip Van",
+    "category": "Transport",
+    "description": "Pre-shelved logistics van tailored for film crews and AV integrators moving rolling road cases and truss hardware.",
+    "brand": "Mercedes-Benz",
+    "model": "Sprinter Grip Edition",
+    "condition": "Like New",
+    "rentalType": "Daily",
+    "rentalPrice": 210,
+    "totalQuantity": 2,
+    "availableQuantity": 2,
+    "location": "Atlanta, GA",
+    "image": "/src/assets/images/equip_vehicle_cargo_van_1794926296946.jpg",
+    "terms": "Includes aluminum loading ramp and 6x heavy-duty ratchet straps.",
+    "specs": [
+      "Payload: 3,600 lbs",
+      "Ramp Capacity: 1,500 lbs",
+      "Interior Lighting: Dual LED Strip",
+      "Inverter: 1500W Cab Auxiliary"
+    ],
+    "status": "Pending",
+    "owner": {
+      "userId": "6b059f13a46de1fef34c4c6e",
+      "name": "Test Owner",
+      "email": "testowner1@gmail.com"
+    },
+    "rating": 4.9,
+    "reviewCount": 0,
+    "createdAt": {
+      "$date": "2026-11-15T14:25:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-15T14:25:00.000Z"
+    }
+  }
+]
