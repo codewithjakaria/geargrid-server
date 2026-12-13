@@ -91,6 +91,10 @@ export function createFavoriteRouter(db, verifyToken) {
         return res.status(400).json({ message: 'Invalid equipment ID' });
       }
 
+
+
+
+// favorite page
       const result = await favorites.deleteOne({
         customerId: req.dbUser._id.toString(),
         equipmentId: new ObjectId(equipmentId),
